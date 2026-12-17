@@ -125,6 +125,17 @@ Paket SFX tinggal di `assets/sfx_pack/`:
 | `whoosh_zoom.wav` | Zoom-in / zoom-out ke bukti |
 | `bgm_investigasi.mp3` | Musik latar investigasi (opsional, milik user) |
 
+Selain 4 file utama di atas, `assets/sfx_pack/library/` menyimpan
+**seluruh 113 sound effect CC0 1.0** dari repo publik
+[kmilo93sd/agent-video-editor](https://github.com/kmilo93sd/agent-video-editor)
+(kategori: transition, office, stinger, click, appear, notification,
+typing, success, error, impact, ambience), lengkap dengan
+`SFX_CATALOG.json` (durasi, kategori, saran pemakaian, asal-usul per
+file) dan `SFX_LICENSES.md` (lisensi per file, CC0, tanpa wajib
+atribusi). Jika aksi layar butuh suara di luar 4 file utama — misalnya
+error buzz, success chime, suara kantor, atau whoosh varian lain —
+cari dulu di katalog library ini sebelum generate sintetis.
+
 - **Prioritas 1 — file asli:** selalu pakai file dari `assets/sfx_pack/`
   yang cocok dengan aksi di timeline. SFX diletakkan tepat pada detik
   aksinya terjadi, volume wajar di bawah narasi (klik/ketik pelan,

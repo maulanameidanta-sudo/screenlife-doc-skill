@@ -40,7 +40,8 @@ screenlife-doc-skill/
         ├── keyboard_type.wav
         ├── notif_pop.wav
         ├── whoosh_zoom.wav
-        └── bgm_investigasi.mp3 (opsional, sediakan sendiri)
+        ├── bgm_investigasi.mp3 (opsional, sediakan sendiri)
+        └── library/ (113 SFX CC0 + SFX_CATALOG.json + SFX_LICENSES.md)
 ```
 
 Empat file SFX `.wav` diambil dari repo publik
@@ -54,7 +55,10 @@ Empat file SFX `.wav` diambil dari repo publik
 | `notif_pop.wav` | `notification-1.wav` | Kenney Interface Sounds (`glass_001.ogg`), CC0 |
 | `whoosh_zoom.wav` | `whoosh-soft.wav` | Dibuat untuk katalog tersebut, didedikasikan CC0 |
 
-Lisensi per file tercatat di `LICENSES.md` dan `catalog.json` repo asal.
+Seluruh 113 sound effect CC0 dari repo asal juga diunduh ke
+`assets/sfx_pack/library/` untuk kebutuhan berikutnya, lengkap dengan
+`SFX_CATALOG.json` dan `SFX_LICENSES.md`. Lisensi per file tercatat di
+kedua file itu (aslinya `LICENSES.md` dan `catalog.json` di repo asal).
 Ganti dengan SFX lain kapan saja, nama file tetap sama; bila file hilang,
 skill mengenerate pengganti sintetis lewat Python/NumPy.
 `bgm_investigasi.mp3` tidak disertakan karena musik latar adalah milik
